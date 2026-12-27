@@ -1,4 +1,0 @@
-{
-  "title": "AI Service",
-  "pages": ["ListAIProviderModels", "ListAIProviderTypes", "SuggestTags", "Transcribe"]
-}
